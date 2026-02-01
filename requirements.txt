@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+openai
+httpx
+tiktoken
+langdetect
+PyMuPDF
+sse-starlette
+python-multipart
+pytest
+pytest-asyncio
+pytest-cov
+respx
